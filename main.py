@@ -26563,6 +26563,7 @@ TELEGRAM_STARS_PACKAGES = (
 )
 
 TELEGRAM_STAR_BUTTON_EMOJI_ID = "6305280073796689362"
+TELEGRAM_GIFT_BUTTON_EMOJI_ID = "6303251320224622462"
 TELEGRAM_WARNING_EMOJI_ID = "5368454557288391017"
 TELEGRAM_GIFT_OWNER_USERNAME = "arshxy"
 TELEGRAM_GIFT_USD_PER_STAR = 1.0 / 84.0
@@ -27044,7 +27045,11 @@ def coin_keyboard():
             callback_data="stars_deposit",
             icon_custom_emoji_id=TELEGRAM_STAR_BUTTON_EMOJI_ID,
         ),
-        success_btn("Telegram Gifts", callback_data="deposit_gifts"),
+        success_btn(
+            "Telegram Gifts",
+            callback_data="deposit_gifts",
+            icon_custom_emoji_id=TELEGRAM_GIFT_BUTTON_EMOJI_ID,
+        ),
     ])
     rows.append([danger_btn("Back", callback_data="back_to_menu")])
     return InlineKeyboardMarkup(rows)
@@ -33112,7 +33117,11 @@ async def deposit_crypto_command(update: Update, context: ContextTypes.DEFAULT_T
 
     # Keep the gift and Stars deposit options together at the top of the menu.
     keyboard = [[
-        success_btn("Telegram Gifts", callback_data="deposit_gifts"),
+        success_btn(
+            "Telegram Gifts",
+            callback_data="deposit_gifts",
+            icon_custom_emoji_id=TELEGRAM_GIFT_BUTTON_EMOJI_ID,
+        ),
         success_btn(
             "Telegram Stars",
             callback_data="stars_deposit",

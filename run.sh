@@ -8,6 +8,11 @@ if [[ -n "${PYTHON_BIN:-}" ]]; then
   exec env PYTHONUNBUFFERED=1 "$PYTHON_BIN" main.py
 fi
 
+# A standard VPS install created by vps_start.sh.
+if [[ -x "$PROJECT_DIR/.venv/bin/python" ]]; then
+  exec env PYTHONUNBUFFERED=1 "$PROJECT_DIR/.venv/bin/python" main.py
+fi
+
 # Replit's managed Python environment is one directory above this project.
 if [[ -x "$PROJECT_DIR/../.pythonlibs/bin/python" ]]; then
   exec env PYTHONUNBUFFERED=1 "$PROJECT_DIR/../.pythonlibs/bin/python" main.py
