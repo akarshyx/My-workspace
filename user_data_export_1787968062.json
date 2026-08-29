@@ -1,9 +1,9 @@
 {
-  "timestamp": 1787967379.882398,
-  "export_date": "Sat Aug 29 01:36:19 2026",
+  "timestamp": 1787968062.583606,
+  "export_date": "Sat Aug 29 01:47:42 2026",
   "total_users": 3,
   "user_balances": {
-    "8598790977": 0.0,
+    "8598790977": 356.0,
     "7234698079": 0.0,
     "5546452717": 0.0
   },
@@ -12,7 +12,13 @@
       "joined_at": 1787837669.2444487,
       "username": "arshxy",
       "first_name": "#1",
-      "currency": "USD"
+      "currency": "USD",
+      "lt_games": 1,
+      "lt_wins": 0,
+      "lt_won": 0.0,
+      "lt_wagered": 200.0,
+      "lt_first_game_ts": 1787967685,
+      "lt_last_game_ts": 1787967685
     },
     "5546452717": {
       "joined_at": 1787846994.3596997,
@@ -22,8 +28,22 @@
     }
   },
   "user_levels": {},
-  "user_wagering_totals": {},
-  "user_match_history": {},
+  "user_wagering_totals": {
+    "8598790977": 200.0
+  },
+  "user_match_history": {
+    "8598790977": [
+      {
+        "timestamp": 1787967685,
+        "id": "85694",
+        "game": "dice",
+        "bet": 200.0,
+        "result": "loss",
+        "winnings": 0,
+        "profit": -200.0
+      }
+    ]
+  },
   "referral_data": {},
   "referral_earnings": {},
   "user_raffle_tickets": {},
@@ -32,6 +52,6 @@
   "active_games": {},
   "hilo_games": {},
   "crypto_house_balances": {
-    "USDT": 1200.0
+    "USDT": 1600.0
   }
 }
